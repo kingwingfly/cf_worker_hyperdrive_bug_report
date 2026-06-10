@@ -1,0 +1,10 @@
+name = "cf_worker_hyperdrive_bug_report"
+main = "build/worker/shim.mjs"
+compatibility_date = "2026-06-01"
+
+[build]
+command = "cargo install -q worker-build && worker-build --release"
+
+[[hyperdrive]]
+binding = "HYPERDRIVE"
+id = "<your-hyperdrive-id>"

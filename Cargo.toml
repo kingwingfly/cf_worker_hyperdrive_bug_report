@@ -1,0 +1,9 @@
+[package]
+name = "cf_worker_hyperdrive_bug_report"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+worker = { version = "0.8", features = ["tokio-postgres"] }
+tokio-postgres = { version = "0.7", default-features = false, features = ["js", "array-impls"] }
+postgres-types = { version = "0.2", features = ["array-impls", "derive"] }
